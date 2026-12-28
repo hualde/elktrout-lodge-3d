@@ -1,0 +1,147 @@
+{
+  "property": {
+    "name": "Elktrout Lodge on the Colorado River",
+    "subtitle": "Grand County, CO \u00b7 80 Deeded Acres \u00b7 $4,900,000",
+    "address": "1853 County Road 33, Kremmling, CO 80459",
+    "acres": 80.0,
+    "acresLabel": "80 Deeded Acres",
+    "price": "$4,900,000",
+    "county": "Grand County, Colorado",
+    "brokerage": "Ranch Marketing Associates",
+    "brokerName": "Billy Long",
+    "listingUrl": "https://www.rmabrokers.com/property/elktrout-lodge-on-the-colorado-river/",
+    "elevationRangeFt": [
+      7329,
+      7433
+    ],
+    "highestPeakFt": 11726,
+    "parcelsCount": 1,
+    "usfsDistanceMiles": 6.22
+  },
+  "origin": {
+    "lon": -106.342081,
+    "lat": 40.046409,
+    "mPerDegLon": 85336.09835191103,
+    "mPerDegLat": 111036.6351794754,
+    "baseElevationM": 2236.22
+  },
+  "inner": {
+    "minE": -1600.0,
+    "maxE": 1600.0,
+    "minN": -1600.0,
+    "maxN": 1600.0,
+    "nx": 513,
+    "nz": 513,
+    "step": 6.25,
+    "minElevM": 2233.799,
+    "maxElevM": 2672.408
+  },
+  "outer": {
+    "minE": -16000.0,
+    "maxE": 16000.0,
+    "minN": -20800.0,
+    "maxN": 14400.0,
+    "nx": 641,
+    "nz": 705,
+    "step": 50.0,
+    "minElevM": 2107.384,
+    "maxElevM": 3574.087,
+    "holeCol0": 288,
+    "holeCol1": 352,
+    "holeRow0": 256,
+    "holeRow1": 320
+  },
+  "chm": {
+    "size": 512,
+    "maxHeightM": 40.0
+  },
+  "stats": {
+    "treeCount": 16708,
+    "hydroSegments": 482,
+    "roadsCount": 481,
+    "buildingsCount": 20
+  },
+  "qualityAudit": {
+    "totalTrees": 16708,
+    "nhdWaterbodiesChecked": 568,
+    "nhdAreasChecked": 3,
+    "osmWaterPolysChecked": 713,
+    "coreFlowlinesChecked": 276,
+    "roofsChecked": 150,
+    "treesInNhdWaterbodies": 0,
+    "treesInNhdAreas": 0,
+    "treesInOsmWater": 0,
+    "treesInBufferedWater": 0,
+    "treesInLidarClass9Water": 0,
+    "treesInNaipWater": 0,
+    "treesOnRoofs": 0
+  },
+  "anchors": {
+    "usfsBorder": [
+      4050.1,
+      -9154.1
+    ],
+    "headquarters": [
+      -161.6,
+      -51.8
+    ],
+    "coloradoRiver": [
+      390.8,
+      -223.0
+    ],
+    "blueRiverConfluence": [
+      -4431.0,
+      -1156.0
+    ],
+    "goreCanyon": [
+      -12196.0,
+      -3488.0
+    ],
+    "kremmling": [
+      -3995.0,
+      1387.0
+    ],
+    "wolfordReservoir": [
+      -5369.0,
+      10947.0
+    ],
+    "greenMtnReservoir": [
+      3079.0,
+      -18700.0
+    ],
+    "kremmlingCliffs": [
+      -4000.0,
+      4550.0,
+      8715
+    ],
+    "wolfordMtn": [
+      -8500.0,
+      5750.0,
+      8010
+    ],
+    "sheepMtn": [
+      7000.0,
+      -800.0,
+      8097
+    ],
+    "williamsPeak": [
+      13800.0,
+      -17300.0,
+      11605
+    ],
+    "goreRangePeak": [
+      -6850.0,
+      -18550.0,
+      11198
+    ]
+  },
+  "sources": [
+    "USGS 3DEP Bare-Earth DEM (6.25m Hero Core + 50m Grand County Alpine Panorama)",
+    "USGS 3DEP 2020 Classified LiDAR (CO_NorthwestCO_2020_D20, 9 LAZ Tiles) + MRLC NLCD 2021",
+    "USDA / USGS NAIP Aerial Orthoimagery (Grand County, CO)",
+    "Grand County, CO Official Cadastral Parcel GIS (PIN 144115300178 / Schedule R308741)",
+    "BLM Surface Management Agency (Arapaho NF, Medicine Bow-Routt NF, BLM & Colorado State Land)",
+    "USGS NHD High-Resolution Hydrography (Colorado River Channel, Blue River, Muddy Creek, Reservoirs)",
+    "FEMA / ORNL USA Structures Building Footprints"
+  ]
+}
